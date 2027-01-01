@@ -1,16 +1,16 @@
 {
-  "version": "1.0.57",
+  "version": "1.0.58",
   "description": "Terminal-based AI coding assistant",
   "homepage": "https://github.com/FerroxLabs/fuigo",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.57/fuigo-1.0.57-windows-x86_64#/fuigo.exe",
-      "hash": "a66bb4ec6383576a85564f69f3fd60cee646b50748ca406bdb6e119a770cd745"
+      "url": "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.58/fuigo-1.0.58-windows-x86_64#/fuigo.exe",
+      "hash": "6847ea29b686a6cbc76987be007bd9150b5234d49ffc81981c302691f1852230"
     },
     "arm64": {
-      "url": "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.57/fuigo-1.0.57-windows-aarch64#/fuigo.exe",
-      "hash": "422884b5f6efd87e41b4ca34ba4b3e8de5f68ea0ea753f092562e2c75b944ce8"
+      "url": "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.58/fuigo-1.0.58-windows-aarch64#/fuigo.exe",
+      "hash": "422a70dc1bb742b3ee8e314bdb1bab3bc0ac7ab2c747c035482d0071aff08667"
     }
   },
   "bin": "fuigo.exe"
